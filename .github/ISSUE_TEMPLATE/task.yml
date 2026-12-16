@@ -1,0 +1,40 @@
+name: Project task
+description: Track a research, design, implementation, or documentation task.
+title: "[TASK] "
+labels: ["task"]
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: What outcome should this task deliver?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and acceptance criteria
+      description: List the expected outputs and how completion will be verified.
+    validations:
+      required: true
+  - type: dropdown
+    id: workstream
+    attributes:
+      label: Workstream
+      options:
+        - Project management and research
+        - Wazuh integration
+        - Backend development
+        - Data analytics
+        - AI integration
+        - Frontend development
+        - Testing and documentation
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies and blockers
+      description: Mention related issues, decisions, or access needed.
+    validations:
+      required: false
