@@ -1,0 +1,30 @@
+name: Research task
+description: Track a research question or technical investigation.
+title: "[RESEARCH] "
+labels: ["research"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Proposed method and sources
+    validations:
+      required: true
+  - type: textarea
+    id: findings
+    attributes:
+      label: Findings and evidence
+      description: Add sources and distinguish evidence from assumptions.
+    validations:
+      required: false
+  - type: textarea
+    id: conclusion
+    attributes:
+      label: Conclusion and next steps
+    validations:
+      required: false
