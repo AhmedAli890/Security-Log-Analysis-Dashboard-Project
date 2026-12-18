@@ -1,7 +1,7 @@
 # Security Log Analysis Dashboard Project
 
 <p align="center">
-  <img src="assets/project-overview.jpg" alt="Security Log Analysis Dashboard Project overview" width="100%">
+  <img src="assets/project-overview.png" alt="Security Log Analysis Dashboard" width="100%">
 </p>
 
 **An AI-Assisted Security Log Analysis and Threat Detection Platform Using Wazuh SIEM**
